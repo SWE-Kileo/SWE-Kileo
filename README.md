@@ -1,6 +1,6 @@
 # Hi, I'm Innocent Kileo 👋
 
-🎓 Computer Science student at University of the People  
+🎓 Bachelor's Degree in Computer Science student at University of the People  
 📍 Dar es Salaam, Tanzania  
 💻 Currently learning: Java, Python, MySQL  
 🚀 Building: real projects from my coursework  
