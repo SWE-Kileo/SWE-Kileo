@@ -8,7 +8,7 @@
 
 ## 🛠️ Skills
 - **Languages:** C, Java, Python (learning)
-- **Web:** HTML, CSS
+- **Web:** HTML, CSS, JavaScript
 - **Tools:** VS Code, Git, GitHub
 - **Databases:** MySQL (learning)
 
